@@ -30,7 +30,7 @@ pydantic-core==2.46.2
     # via pydantic
 pyjwt==2.13.0
     # via python-arango
-python-arango==8.3.2 ; python_version >= "3.8"
+python-arango==8.3.4 ; python_version >= "3.8"
     # via ransomware2stix (pyproject.toml)
 python-dateutil==2.9.0.post0
     # via ransomware2stix (pyproject.toml)
